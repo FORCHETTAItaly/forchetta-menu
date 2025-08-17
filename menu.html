@@ -1,0 +1,699 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>قائمة الطعام - Restaurant Menu</title>
+  <style>
+    body {
+      font-family: Arial, Tahoma, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fafafa;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(to right, #b22222, #e74c3c);
+      color: #fff;
+      text-align: center;
+      padding: 20px 10px;
+      border-radius: 0 0 12px 12px;
+    }
+    header img {
+      width: 230px;
+      height: 150px;
+      object-fit: cover;
+      margin-bottom: 10px;
+      border: 1px solid #fff;
+    }
+    header h1 {
+      margin: 5px 0;
+      font-size: 26px;
+    }
+    header p {
+      margin: 0;
+      font-size: 16px;
+      opacity: 0.9;
+    }
+
+    .section {
+      margin: 20px;
+    }
+    .section h2 {
+      background: #d35400;
+      padding: 10px;
+      border-radius: 8px;
+      text-align: center;
+      font-size: 20px;
+      margin-bottom: 15px;
+    }
+    .item {
+      display: flex;
+      align-items: center;
+      background: #fff;
+      padding: 12px;
+      margin-bottom: 12px;
+      border-radius: 12px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      flex-wrap: wrap;
+    }
+    .item img {
+      width: 100px;
+      height: 50px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-left: 10px;
+    }
+    .details {
+      flex: 1;
+      min-width: 200px;
+    }
+    .details h3 {
+      margin: 0;
+      font-size: 18px;
+    }
+    .details p {
+      margin: 4px 0;
+      font-size: 14px;
+      color: #555;
+    }
+    .price {
+      font-weight: bold;
+      margin-right: 10px;
+      white-space: nowrap;
+    }
+
+    footer {
+      background: #333;
+      color: #fff;
+      text-align: center;
+      padding: 15px 10px;
+      margin-top: 30px;
+      border-radius: 12px 12px 0 0;
+    }
+    footer p {
+      margin: 5px 0;
+      font-size: 14px;
+    }
+
+    /* موبايل */
+    @media (max-width: 600px) {
+      .item {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .item img {
+        margin: 0 0 10px 0;
+        width: 100%;
+        height: auto;
+      }
+      .price {
+        align-self: flex-end;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- اللوغو + اسم المطعم -->
+<header>
+  <img src="logo.jpg" alt="شعار المطعم">
+  <h1>مطعم فوركيتا ايطالي</h1>
+  <p>FORCHETTA ITALIAN RESTAURANT</p>
+</header>
+
+<!-- قسم البوفيه -->
+<div class="section">
+  <h2>باستا - نودلز - P A S T A  &  N O O D L E S</h2>
+  
+  <div class="item">
+    <img src="1.jpg" alt="Sweet & Sour Chicken">
+    <div class="details">
+      <h3>Chicken Pasta  </h3>
+      <p>باستا دجاج</p>
+      <p></p>
+    </div>
+    <span class="price">KD 2.500</span>
+  </div>
+
+  <div class="item">
+    <img src="2.jpg" alt="Bechamel Pasta">
+    <div class="details">
+      <h3>  Shrimp Pasta</h3>
+      <p>باستا روبيان</p>
+      <p></p>
+    </div>
+    <span class="price">KD 3.000</span>
+  </div>
+</div>
+
+ <div class="item">
+    <img src="3.jpg" alt="Sweet & Sour Chicken">
+    <div class="details">
+      <h3> Vegetable Pasta</h3>
+      <p>باستا خضار </p>
+      <p></p>
+    </div>
+    <span class="price">KD 2.250</span>
+  </div>
+
+
+<div class="item">
+    <img src="4.jpg" alt="Sweet & Sour Chicken">
+    <div class="details">
+      <h3>  Vegetable Noodles</h3>
+      <p>نودلز خضار</p>
+      <p></p>
+    </div>
+    <span class="price">KD 2.250</span>
+  </div>
+
+<div class="item">
+    <img src="5.jpg" alt="Sweet & Sour Chicken">
+    <div class="details">
+      <h3>  Chicken Noodles</h3>
+      <p>نودلز دجاج</p>
+      <p></p>
+    </div>
+    <span class="price">KD 2.500</span>
+  </div>
+
+<div class="item">
+    <img src="6.jpg" alt="Sweet & Sour Chicken">
+    <div class="details">
+      <h3>  Chicken & Shrimp Pasta</h3>
+      <p>ميكس باستا دجاج و روبيان</p>
+      <p></p>
+    </div>
+    <span class="price">KD 3.500</span>
+  </div>
+<div class="item">
+    <img src="7.jpg" alt="Sweet & Sour Chicken">
+    <div class="details">
+      <h3>  Bechamel Pasta</h3>
+      <p>معكرونة بيشاميل / بالقطعة</p>
+      <p></p>
+    </div>
+    <span class="price">KD 0.750</span>
+  </div>
+<div class="item">
+    <img src="8.jpg" alt="Sweet & Sour Chicken">
+    <div class="details">
+      <h3>باستا سادة - Plain Pasta</h3>
+      <p></p>
+      <p></p>
+    </div>
+    <span class="price">KD 2.000</span>
+  </div>
+
+
+
+
+<!-- البوفيه -->
+<div class="section">
+  <h2>بوفيـــــــــه - B U F F E T</h2>
+  
+  <div class="item">
+    <img src="9.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3>Sweet and sour chicken </h3>
+      <p>دجاج حامض حلو</p>
+      <p></p>
+    </div>
+    <span class="price">KD 1.000</span>
+  </div>
+</div>
+
+<div class="item">
+    <img src="10.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3>Spicy chicken </h3>
+      <p>دجاج حار</p>
+      <p></p>
+    </div>
+    <span class="price">KD 1.000</span>
+  </div>
+</div>
+
+<div class="item">
+    <img src="11.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3>Sweet chicken</h3>
+      <p>دجاج بارد</p>
+      <p></p>
+    </div>
+    <span class="price">KD 1.000</span>
+  </div>
+</div>
+
+<div class="item">
+    <img src="13.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3>Small Meat platter</h3>
+      <p>طبق لحم صغير</p>
+      <p> </p>
+    </div>
+    <span class="price">KD 1.000</span>
+  </div>
+</div>
+
+<div class="item">
+    <img src="12.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3>Okra broth</h3>
+      <p>مرق بامية</p>
+      <p></p>
+    </div>
+    <span class="price">KD 1.000</span>
+  </div>
+</div>
+
+<div class="item">
+    <img src="14.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3>مشكل1/ Combo One</h3>
+      <p>نوعين من اللحم أو الدجاج +نودلز أو أرز</p>
+      <p>Two types of meat or chicken + noodles or rice</p>
+    </div>
+    <span class="price">KD 2.250</span>
+  </div>
+</div>
+
+<div class="item">
+    <img src="15.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3>مشكل 2/ Combo Two</h3>
+      <p>نوع لحم أو دجاج+ بشاميل أو
+محاشي+ نودلز أو أرز</p>
+      <p>Meat or chicken + bechamel or stuffed vegetables + noodles or rice</p>
+    </div>
+    <span class="price">KD 0.500</span>
+  </div>
+</div>
+
+<div class="item">
+    <img src="16.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3>مشكل 3 / Combo Three</h3>
+      <p>نوعان لحم أو دجاج +نوع من اختيارك + نودلز أو أرز</p>
+      <p>Two types of meat or chicken + one of your choice + noodles or rice</p>
+    </div>
+    <span class="price">KD 2.500</span>
+  </div>
+</div>
+
+<div class="item">
+    <img src="17.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3>مشكل 4 / Combo Four:</h3>
+      <p>نوع لحم أو دجاج + روبيان+نودلز أو أرز</p>
+      <p>Meat or chicken + shrimp + noodles or rice</p>
+    </div>
+    <span class="price">KD 3.250</span>
+  </div>
+</div>
+
+<div class="item">
+    <img src="48.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3>Fried rice + chicken + vegetables</h3>
+      <p>أرز مقلي + دجاج + خضار</p>
+      <p></p>
+    </div>
+    <span class="price">KD 2.500</span>
+  </div>
+</div>
+
+<div class="item">
+    <img src="49.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3>Fried rice + vegetables</h3>
+      <p> أرز مقلي + خضار</p>
+      <p></p>
+    </div>
+    <span class="price">KD 2.250</span>
+  </div>
+</div>
+
+<div class="item">
+    <img src="18.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3>Spicy potatoes</h3>
+      <p> بطاطا حارة</p>
+      <p></p>
+    </div>
+    <span class="price">KD 0.750</span>
+  </div>
+</div>
+
+
+<!-- قسم المشروبات -->
+<div class="section">
+  <h2>بيتــــــــــزا - P I  Z  Z  A</h2>
+  
+  <div class="item">
+    <img src="19.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3> Vegetable pizza</h3>
+      <p> بيتزا خضار</p>
+      <p></p>
+    </div>
+    <span class="price">KD 2.500</span>
+  </div>
+</div>
+
+<div class="item">
+    <img src="20.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3> Margherita pizza</h3>
+      <p>بيتزا مارغريتا</p>
+      <p></p>
+    </div>
+    <span class="price">KD 2.500</span>
+  </div>
+</div>
+
+<div class="item">
+    <img src="21.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3> Pepperoni pizza</h3>
+      <p> بيتزا ببيروني</p>
+      <p></p>
+    </div>
+    <span class="price">KD 2.500</span>
+  </div>
+</div>
+
+<div class="item">
+    <img src="23.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3>Chicken pizza</h3>
+      <p> بيتزا دجاج</p>
+      <p></p>
+    </div>
+    <span class="price">KD 2.500</span>
+  </div>
+</div>
+
+
+<!-- قسم المشروبات -->
+<div class="section">
+  <h2>الوجبـــــــات والساندويتش -  S A N D W I C H E S & M E A L S</h2>
+  
+  <div class="item">
+    <img src="22.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3> Beef burger</h3>
+      <p> برغر لحم</p>
+      <p></p>
+    </div>
+    <span class="price">KD 2.000</span>
+  </div>
+</div>
+
+<div class="item">
+    <img src="24.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3> Chicken burger</h3>
+      <p> برغر دجاج</p>
+      <p></p>
+    </div>
+    <span class="price">KD 1.750</span>
+  </div>
+</div>
+
+<div class="item">
+    <img src="25.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3> Shawarma wrap</h3>
+      <p> ساندويش شاورما</p>
+      <p></p>
+    </div>
+    <span class="price">KD 0.800</span>
+  </div>
+</div>
+
+<div class="item">
+    <img src="26.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3> Shawarma meal</h3>
+      <p> وجبة شاورما</p>
+      <p></p>
+    </div>
+    <span class="price">KD 1.750</span>
+  </div>
+</div>
+
+<div class="item">
+    <img src="28.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3> Halloumi wrap</h3>
+      <p>ساندويش حلوم</p>
+      <p></p>
+    </div>
+    <span class="price">KD 0.750</span>
+  </div>
+</div>
+
+<div class="item">
+    <img src="28.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3> Kraft wrap</h3>
+      <p> ساندويش كرافت</p>
+      <p></p>
+    </div>
+    <span class="price">KD 0.750</span>
+  </div>
+</div>
+
+<div class="item">
+    <img src="30.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3> Labneh wrap</h3>
+      <p> ساندويش لبنة</p>
+      <p></p>
+    </div>
+    <span class="price">KD 0.750</span>
+  </div>
+</div>
+
+<div class="item">
+    <img src="31.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3> French frise</h3>
+      <p> بطاطا مقلية</p>
+      <p></p>
+    </div>
+    <span class="price">KD 0.500</span>
+  </div>
+</div>
+
+<div class="item">
+    <img src="27.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3> French fries + cheese sauce + jalapenos</h3>
+      <p> بطاطا مقلية + صوص جبن+ هالبينو</p>
+      <p></p>
+    </div>
+    <span class="price">KD 2.500</span>
+  </div>
+</div>
+
+
+
+<!-- قسم المشروبات -->
+<div class="section">
+  <h2>سلطـــــــات-  S A L A D S</h2>
+  
+  <div class="item">
+    <img src="32.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3> Stuffed grape leaves/ 8 pcs</h3>
+      <p> ورق عنب / 8 حبة</p>
+      <p></p>
+    </div>
+    <span class="price">KD 1.000</span>
+  </div>
+</div>
+
+<div class="item">
+    <img src="33.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3> Stuffed zucchini/ 4 pcs</h3>
+      <p> كوسا محشي / 4 حبة</p>
+      <p></p>
+    </div>
+    <span class="price">KD 1.000</span>
+  </div>
+</div>
+<div class="item">
+    <img src="34.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3> Tabbouleh</h3>
+      <p> تبولة</p>
+      <p></p>
+    </div>
+    <span class="price">KD 0.750</span>
+  </div>
+</div>
+<div class="item">
+    <img src="36.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3> Yogurt with cucumbers</h3>
+      <p> لبن بخيار</p>
+      <p></p>
+    </div>
+    <span class="price">KD 0.750</span>
+  </div>
+</div>
+<div class="item">
+    <img src="35.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3> Artichoke salad</h3>
+      <p>سلطة خرشوف</p>
+      <p></p>
+    </div>
+    <span class="price">KD 0.750</span>
+  </div>
+</div>
+<div class="item">
+    <img src="37.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3> Eggplant fatteh salad</h3>
+      <p> سلطة فتة باذنجان</p>
+      <p></p>
+    </div>
+    <span class="price">KD 0.750</span>
+  </div>
+</div>
+<div class="item">
+    <img src="38.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3> Cauliflower fatten salad</h3>
+      <p> سلطة فتة زهرة</p>
+      <p></p>
+    </div>
+    <span class="price">KD 0.750</span>
+  </div>
+</div>
+<div class="item">
+    <img src="40.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3> Mayonnaise corn salad </h3>
+      <p>سلطة ذرة بالمايونيز</p>
+      <p></p>
+    </div>
+    <span class="price">KD 0.750</span>
+  </div>
+</div>
+<div class="item">
+    <img src="39.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3> Coleslaw salad </h3>
+      <p>سلطة كول سلو</p>
+      <p></p>
+    </div>
+    <span class="price">KD 0.750</span>
+  </div>
+</div>
+<div class="item">
+    <img src="41.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3> Beetroot salad </h3>
+      <p>سلطة شمندر</p>
+      <p></p>
+    </div>
+    <span class="price">KD 0.750</span>
+  </div>
+</div>
+<div class="item">
+    <img src="42.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3> Mix salad</h3>
+      <p> ميكس سلطات</p>
+      <p></p>
+    </div>
+    <span class="price">KD 2.000</span>
+  </div>
+</div>
+
+<!-- قسم المشروبات -->
+<div class="section">
+  <h2>المشروبات -   D R I N K S    </h2>
+  
+  <div class="item">
+    <img src="43.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3>Tea</h3>
+      <p>شاي</p>
+      <p></p>
+    </div>
+    <span class="price">KD 0.250</span>
+  </div>
+</div>
+
+<div class="item">
+    <img src="44.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3>Karak tea </h3>
+      <p>شاي كرك</p>
+      <p></p>
+    </div>
+    <span class="price">KD 0.500</span>
+  </div>
+</div>
+
+<div class="item">
+    <img src="50.jpeg" alt="Orange Juice">
+    <div class="details">
+      <h3>Tea Pot</h3>
+      <p>غوري شاي</p>
+      <p></p>
+    </div>
+    <span class="price">KD 1.500</span>
+  </div>
+</div>
+
+<div class="item">
+    <img src="51.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3>Coffee</h3>
+      <p>قهوة</p>
+      <p></p>
+    </div>
+    <span class="price">KD 0.750</span>
+  </div>
+</div>
+
+<div class="item">
+    <img src="45.jpg" alt="Orange Juice">
+    <div class="details">
+      <h3>Orange juice</h3>
+      <p>عصير برتقال طبيعي طازج</p>
+      <p></p>
+    </div>
+    <span class="price">KD 1.000</span>
+  </div>
+</div>
+
+<!-- الفوتر -->
+<footer>
+  <p>📍 العنوان: الكويت - الجهراء - مول سليّل الجهراء</p>
+  <p>📞 هاتف: 98794275 | 98794176</p>
+  <p>📧 forchetta.italy@gmail.com</p>
+</footer>
+
+</body>
+</html>
+<div class="qr-codes">
+ 
+<img src="tiktok.jpg" alt="QR Code 1">
+  
+<img src="instagram.jpg" alt="QR Code 2">
+ 
+ <img src="map.jpg" alt="QR Code 3">
+ 
+</div>
+
+</body>
+</html>
